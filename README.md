@@ -22,11 +22,3 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,git,github,vscode&perline=9" alt="My skills" />
 </p>
-
----
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=devsaqlain01&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-</p>
